@@ -1,0 +1,28 @@
+PODS:
+  - file_selector_macos (0.0.1):
+    - FlutterMacOS
+  - FlutterMacOS (1.0.0)
+  - mac_bookmarks (0.0.1):
+    - FlutterMacOS
+
+DEPENDENCIES:
+  - file_selector_macos (from `Flutter/ephemeral/.symlinks/plugins/file_selector_macos/macos`)
+  - FlutterMacOS (from `Flutter/ephemeral`)
+  - mac_bookmarks (from `Flutter/ephemeral/.symlinks/plugins/mac_bookmarks/macos`)
+
+EXTERNAL SOURCES:
+  file_selector_macos:
+    :path: Flutter/ephemeral/.symlinks/plugins/file_selector_macos/macos
+  FlutterMacOS:
+    :path: Flutter/ephemeral
+  mac_bookmarks:
+    :path: Flutter/ephemeral/.symlinks/plugins/mac_bookmarks/macos
+
+SPEC CHECKSUMS:
+  file_selector_macos: 3310b8135250059788f31680a6927ef7fdf9e87f
+  FlutterMacOS: d0db08ddef1a9af05a5ec4b724367152bb0500b1
+  mac_bookmarks: b434d04ca18d9bc1278b7a2bf614211a683d507b
+
+PODFILE CHECKSUM: 54d867c82ac51cbd61b565781b9fada492027009
+
+COCOAPODS: 1.16.2
